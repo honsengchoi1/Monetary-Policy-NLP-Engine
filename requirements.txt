@@ -6,3 +6,4 @@ numpy==1.26.4
 beautifulsoup4==4.12.3
 requests==2.32.3
 pillow
+pyarrow<26.0.0
